@@ -1,5 +1,11 @@
 [
   {
+    "title": "Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR",
+    "authors": "Zhijie Xia, Samuel Oliveria, Haruto Tanaka, A. Rupam Mahmood",
+    "venue": "arxiv preprint",
+    "pdfUrl": "/beyond-chance.pdf"
+  },
+  {
     "title": "ACRL: Adaptive Control of Training-Inference Discrepancy for Stable Reinforcement Learning",
     "authors": "Wenwu Fan*, Zhijie Xia*, Qihong Lin*, Zhuo Zheng*, Sihao Wang, Qiang Chen, Liangsheng Zhu",
     "venue": "TMLR 2026",
