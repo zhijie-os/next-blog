@@ -120,7 +120,7 @@ export default function Home({ publications }: { publications: Publication[] }) 
               Zhijie Xia
             </h1>
             <p className="mt-1 text-lg text-neutral-700 dark:text-neutral-300">
-              AI Infrastructure Engineer & Researcher
+              RLAI Lab @ University of Alberta
             </p>
             <p className="mt-3 text-base text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-lg">
               I build AI infrastructure and conduct research in reinforcement learning. Previously at Huawei, Lucid Vision Labs,
