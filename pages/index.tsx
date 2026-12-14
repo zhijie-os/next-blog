@@ -122,10 +122,10 @@ export default function Home({ publications }: { publications: Publication[] }) 
             <p className="mt-1 text-lg text-neutral-700 dark:text-neutral-300">
               RLAI Lab @ University of Alberta
             </p>
-            <p className="mt-3 text-base text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-lg">
+            {/* <p className="mt-3 text-base text-neutral-700 dark:text-neutral-300 leading-relaxed max-w-lg">
               I build AI infrastructure and conduct research in reinforcement learning. Previously at Huawei, Lucid Vision Labs,
               and the Programmable Reality Lab. MSc student at University of Alberta under Dr. Rupam Mahmood.
-            </p>
+            </p> */}
 
             <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-neutral-500 dark:text-neutral-400">
               <a href="mailto:zhijiexiacs@gmail.com" className="hover:text-blue-600 dark:hover:text-blue-400 hover:no-underline">Email</a>
